@@ -1,14 +1,12 @@
-import {View, Text} from 'react-native'
-import {useLocalSearchParams} from "expo-router";
+import { useLocalSearchParams, Link } from "expo-router";
+import { Text, View } from "react-native";
 
-const SubscriptionsDetails = () => {
-    const { id } = useLocalSearchParams<{ id: string }>();
+export default function SubscriptionsDetail() {
+    const { id } = useLocalSearchParams();
     return (
         <View>
             <Text>Subscriptions Details: {id}</Text>
-            <link href="/">Go Back</link>
-
+            <Link href="/">Go Back</Link>
         </View>
-    )
+    );
 }
-export default SubscriptionsDetails
